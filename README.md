@@ -1,14 +1,14 @@
-### 👨‍💻 Software Engineer | Full-Stack & Mobile Developer
+### 👨‍💻 Software Engineer | Mobile & Frontend Developer
 
-I am a **Software Engineer** specializing in scalable web and cross-platform mobile application development, with a strong track record of building internal enterprise platforms, designing relational database architectures, and implementing clean version control workflows.
+I am a **Software Engineer** with a primary focus on mobile and frontend application development, supported by experience working alongside backend APIs, relational databases, and clean version control workflows.
 
-Currently, I work as a **Frontend & Mobile Developer** at **PT Matahari Putra Prima, Tbk.**, building responsive web interfaces and Flutter mobile applications. I have hands-on experience across **TypeScript, Dart (Flutter), Node.js, Next.js, PHP (Laravel), Go, and Python** to deliver high-performance software solutions that drive daily business operations.
+Currently, I work as a **Frontend & Mobile Developer** at **PT Matahari Putra Prima, Tbk.**, building user interfaces for mobile and web operational applications. I have hands-on experience using **Flutter, Dart, TypeScript, React, Next.js, PHP (Laravel), Node.js, Go, and Python** to support daily business operations.
 
 ---
 
 ### 🚀 Tech Stack & Tools
 
-**Frontend & Mobile:**
+**Mobile & Frontend:**
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
@@ -18,7 +18,7 @@ Currently, I work as a **Frontend & Mobile Developer** at **PT Matahari Putra Pr
 ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
 ![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 
-**Backend:**
+**Backend & APIs:**
 ![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
@@ -41,27 +41,27 @@ Currently, I work as a **Frontend & Mobile Developer** at **PT Matahari Putra Pr
 
 **Frontend & Mobile Developer** @ PT Matahari Putra Prima, Tbk. *(Jun 2026 – Present)*
 - Developed and optimized user interfaces for the company's internal web platform (`pulse.hypermart.co.id`) and mobile logistics application (**TMS Mobile App**).
-- Built responsive, interactive, and user-friendly UI components using React, TypeScript, and Flutter/Dart to support operational workflows.
-- Collaborated on integrating frontend and mobile features with backend RESTful APIs and relational database systems.
+- Built responsive, interactive, and user-friendly UI components using Flutter/Dart, React, and TypeScript to support operational workflows.
+- Collaborated on integrating frontend and mobile features with backend services and relational databases.
 
 **Backend Functional Developer** @ PT Usaha Utama Bersaudara *(Feb 2025 – Jun 2026)*
 - Developed and maintained core operational web applications and RESTful APIs using PHP (Laravel).
-- Implemented complex database queries and backend workflows to support inventory modules, stock movement reports, and logistics management systems.
+- Implemented database queries and backend workflows to support inventory modules, stock movement reports, and logistics management systems.
 
 ---
 
 ### 📌 Featured Projects
 
 - **TMS Mobile App (Flutter)** — *Mobile Application*
-  Developed the User Interface for a Transportation Management System (TMS) mobile application using **Flutter** and **Dart**. Implemented declarative navigation architecture with **GoRouter**, state management with **Provider**, and multi-platform environment configurations (**Android Studio, Xcode, CocoaPods**) for physical devices and emulators.
-- **SIAKAD Universitas Gresik** — *Full-Stack Platform*
-  Developed an end-to-end academic platform using **Next.js 15, TypeScript, and PostgreSQL**. Migrated the architecture from Supabase to a self-hosted PostgreSQL instance via **Docker** with structured schema migrations (`golang-migrate`) and custom RESTful APIs.
+  Developed the User Interface for a Transportation Management System (TMS) mobile application using **Flutter** and **Dart**. Implemented navigation architecture with **GoRouter**, state management with **Provider**, and environment configurations (**Android Studio, Xcode, CocoaPods**) for physical devices and emulators.
+- **SIAKAD Universitas Gresik** — *Web & Database Project*
+  Built web application interfaces and RESTful APIs using **Next.js 15, TypeScript, and PostgreSQL** (via **Docker**), including database schema migrations (`golang-migrate`) and migration from Supabase to self-hosted PostgreSQL.
 - **Pulse Hypermart** — *Frontend Platform*
   Built and maintained modern internal web interfaces using **React 18, Vite, and TypeScript**. Integrated interactive geospatial maps with `react-leaflet` for real-time facility tracking.
 - **Lawang Agung Operational System** — *Backend & API*
-  Developed web applications and RESTful APIs using **PHP 8 (Laravel)** with optimized **MySQL** queries for inventory and logistics workflows.
-- **SCALE QR ID Card Generator** — *Automation Tool*
-  Built a web-based tool using **Python (Streamlit)** and **SQLite** for automated bulk generation of employee QR ID cards with Microsoft Word export support.
+  Developed web applications and RESTful APIs using **PHP 8 (Laravel)** with **MySQL** queries for inventory and logistics workflows.
+- **SCALE QR ID Card Generator** — *Internal Tool*
+  Built a web-based tool using **Python (Streamlit)** and **SQLite** for bulk generation of employee QR ID cards with Microsoft Word export support.
 
 ---
 
@@ -80,4 +80,4 @@ Currently, I work as a **Frontend & Mobile Developer** at **PT Matahari Putra Pr
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:syafrurmubarok@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Akiieez)
 
-*"Enthusiastic about designing high-performance web and mobile software solutions and contributing as a Software Engineer in a fast-paced development team."*
+*"Enthusiastic about building clean mobile and web software solutions and contributing as a Software Engineer in a collaborative development team."*
